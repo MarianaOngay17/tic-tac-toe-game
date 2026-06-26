@@ -1,0 +1,111 @@
+@use 'variables' as v;
+@use 'mixins' as m;
+@use 'sass:color';
+
+body{
+    font-family: v.$fuente_principal;
+    background-color: v.$Slate900;    
+
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;  
+    align-items: center;
+    flex-direction: column;
+    padding: 0 2rem;
+}
+
+.new-game{
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    gap: 1rem;
+    width: 100%;
+
+    &__logo{
+        width: 4rem;
+        align-self: center;
+    }
+
+    &__selectMark{
+        background-color: v.$Slate800;
+        padding: 1rem;
+        border-radius: 16px;
+        border-bottom: 8px solid rgba(16, 26, 31, 1);
+        
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    p{
+        text-transform: uppercase;
+        color: v.$Slate100;
+        letter-spacing: 1px;
+        margin: 0.5rem 0;
+    }
+
+    &__title{
+        font-weight: v.$bold;
+    }
+    &__description{
+        font-weight: v.$regular;
+        font-size: 0.9rem;
+    }
+
+    &__options{
+        background-color: v.$Slate900;
+        padding: 1rem;
+        border-radius: 16px;
+    }
+
+    &__mark{
+        appearance: none;
+        -moz-appearance: none;
+        font-family: v.$fuente_principal;
+        border: none;
+        text-align: center;
+        padding: 0.5rem 5rem;
+        background-color: transparent;
+        cursor: pointer;
+        border-radius: 10px;
+
+        img{
+            width: 3rem;
+            filter: brightness(10) contrast(0.3) sepia(1) hue-rotate(165deg);
+            -webkit-filter: brightness(10) contrast(0.3) sepia(1) hue-rotate(165deg);
+        }
+
+        &:hover{
+            background-color: v.$Slate850;
+        }
+
+        &--active{
+            background-color: v.$BabyBlue; 
+  
+            img{
+                filter: brightness(0) saturate(100%) invert(13%) sepia(14%) saturate(1090%) hue-rotate(161deg) brightness(91%) contrast(90%);
+                -webkit-filter: brightness(0) saturate(100%) invert(13%) sepia(14%) saturate(1090%) hue-rotate(161deg) brightness(91%) contrast(90%);            
+            }
+
+            &:hover{
+                background-color: v.$BabyBlue; 
+            }
+        }
+    }
+
+    &__buttons{
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    #vsCPU{
+        @include m.new-game-button(v.$Amber400, v.$Amber300);
+    }
+    #vsPlayer{
+        @include m.new-game-button(v.$Teal400, v.$Teal300);
+    }
+}

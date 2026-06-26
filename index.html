@@ -5,43 +5,76 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png">
-  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+    
   <title>Frontend Mentor | Tic Tac Toe</title>
 </head>
 <body>
+  <main class="tictactoe">
 
-  <!-- New game menu start -->
+    <!-- New game menu start -->
+    <section class="new-game">
+        
+      <img src="assets/logo.svg" alt="" class="new-game__logo">
 
-  Pick player 1's mark
-  Remember: X goes first
+      <div class="new-game__selectMark">
+        <p class="new-game__title">Pick player 1's mark</p>
+          <div class="new-game__options">
+            <button type="button" class="new-game__mark" id="XMark">
+              <img src="assets/icon-x.svg" alt="X Mark" >
+            </button>
+            <button type="button" class="new-game__mark new-game__mark--active" id="OMark">
+                <img src="assets/icon-o.svg" alt="O Mark" >
+            </button>
+          </div>
+        <p class="new-game__description">Remember: X goes first</p>
+      </div>
 
-  New Game (vs CPU)
-  New Game (vs player)
+      <div class="new-game__buttons">
+        <button type="button" id="vsCPU" class="new-game__button">New Game (vs CPU)</button>
+        <button type="button" id="vsPlayer" class="new-game__button">New Game (vs player)</button>
+      </div>
 
-  <!-- New game menu end -->
+    </section>
+    <!-- New game menu end -->
+
+
+
+  </main>
+
 
   <!-- Game board start -->
 
-  <!-- x/o icon --> turn
+  <!-- x/o icon --> 
+   <!-- turn
 
-  X (You) <!-- Your score -->
-  Ties <!-- Ties score -->
-  X (CPU) <!-- CPU score -->
+  X (You)  -->
+  <!-- Your score -->
+  <!-- Ties  -->
+  <!-- Ties score -->
+  <!-- X (CPU)  -->
+  <!-- CPU score -->
 
-  Oh no, you lost
+  <!-- Oh no, you lost
   You won!
-  Player <!-- 1/2 --> wins!
+  Player  -->
+  <!-- 1/2 -->
+   <!-- wins! -->
 
-  <!-- x/o icon --> takes the round
+  <!-- x/o icon --> 
+   <!-- takes the round
   Round tied
   Restart game?
 
   Quit
   Next round
   No, cancel
-  Yes, restart
+  Yes, restart -->
 
   <!-- Game board end -->
-
+  <script src="js/main.js"></script>
 </body>
 </html>

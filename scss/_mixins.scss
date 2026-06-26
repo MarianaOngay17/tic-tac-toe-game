@@ -1,0 +1,52 @@
+@use 'variables' as v;
+@use 'sass:color';
+
+@mixin lessThanMobile {
+    @media (max-width: 300px) {
+        @content;
+    }
+}
+
+@mixin mobile {
+    @media (min-width: v.$mobile) {
+        @content;
+    }
+}
+
+@mixin tablet {
+    @media (min-width: v.$tablet) {
+        @content;
+    }
+}
+
+@mixin desktop {
+    @media (min-width: v.$desktop) {
+        @content;
+    }
+}
+
+@mixin new-game-button($bgcolor, $hovercolor){
+    appearance: none;
+    -moz-appearance: none;
+
+    width: 100%;
+    font-family: v.$fuente_principal;
+    border: none;
+    padding: 1rem 0;
+    border-radius: 12px;
+    background-color: $bgcolor;
+    box-shadow: 0 8px 0px 0px color.adjust($bgcolor, $lightness: -20%);
+    display: block;
+    cursor: pointer;
+
+    text-transform: uppercase;
+    color: v.$Slate900;
+    font-weight: v.$bold;
+    font-size: 1.2rem;
+    letter-spacing: 1.5px;
+
+    &:hover{
+        background-color: $hovercolor;
+    }
+}
+

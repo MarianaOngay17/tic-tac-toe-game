@@ -1,0 +1,130 @@
+body {
+  font-family: "Outfit", sans-serif;
+  background-color: rgb(26, 42, 51);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 0 2rem;
+}
+
+.new-game {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  gap: 1rem;
+  width: 100%;
+}
+.new-game__logo {
+  width: 4rem;
+  align-self: center;
+}
+.new-game__selectMark {
+  background-color: rgb(31, 54, 65);
+  padding: 1rem;
+  border-radius: 16px;
+  border-bottom: 8px solid rgb(16, 26, 31);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.new-game p {
+  text-transform: uppercase;
+  color: rgb(219, 232, 237);
+  letter-spacing: 1px;
+  margin: 0.5rem 0;
+}
+.new-game__title {
+  font-weight: 700;
+}
+.new-game__description {
+  font-weight: 400;
+  font-size: 0.9rem;
+}
+.new-game__options {
+  background-color: rgb(26, 42, 51);
+  padding: 1rem;
+  border-radius: 16px;
+}
+.new-game__mark {
+  appearance: none;
+  -moz-appearance: none;
+  font-family: "Outfit", sans-serif;
+  border: none;
+  text-align: center;
+  padding: 0.5rem 5rem;
+  background-color: transparent;
+  cursor: pointer;
+  border-radius: 10px;
+}
+.new-game__mark img {
+  width: 3rem;
+  filter: brightness(10) contrast(0.3) sepia(1) hue-rotate(165deg);
+  -webkit-filter: brightness(10) contrast(0.3) sepia(1) hue-rotate(165deg);
+}
+.new-game__mark:hover {
+  background-color: rgb(33, 49, 59);
+}
+.new-game__mark--active {
+  background-color: rgb(169, 208, 241);
+}
+.new-game__mark--active img {
+  filter: brightness(0) saturate(100%) invert(13%) sepia(14%) saturate(1090%) hue-rotate(161deg) brightness(91%) contrast(90%);
+  -webkit-filter: brightness(0) saturate(100%) invert(13%) sepia(14%) saturate(1090%) hue-rotate(161deg) brightness(91%) contrast(90%);
+}
+.new-game__mark--active:hover {
+  background-color: rgb(169, 208, 241);
+}
+.new-game__buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.new-game #vsCPU {
+  appearance: none;
+  -moz-appearance: none;
+  width: 100%;
+  font-family: "Outfit", sans-serif;
+  border: none;
+  padding: 1rem 0;
+  border-radius: 12px;
+  background-color: rgb(242, 177, 55);
+  box-shadow: 0 8px 0px 0px rgb(183.0985915493, 123.5915492958, 11.9014084507);
+  display: block;
+  cursor: pointer;
+  text-transform: uppercase;
+  color: rgb(26, 42, 51);
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: 1.5px;
+}
+.new-game #vsCPU:hover {
+  background-color: rgb(255, 200, 96);
+}
+.new-game #vsPlayer {
+  appearance: none;
+  -moz-appearance: none;
+  width: 100%;
+  font-family: "Outfit", sans-serif;
+  border: none;
+  padding: 1rem 0;
+  border-radius: 12px;
+  background-color: rgb(45, 195, 189);
+  box-shadow: 0 8px 0px 0px rgb(25.875, 112.125, 108.675);
+  display: block;
+  cursor: pointer;
+  text-transform: uppercase;
+  color: rgb(26, 42, 51);
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: 1.5px;
+}
+.new-game #vsPlayer:hover {
+  background-color: rgb(101, 233, 228);
+}
+
+/*# sourceMappingURL=styles.css.map */
