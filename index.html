@@ -41,22 +41,104 @@
     </section>
     <!-- New game menu end -->
 
+    <!-- Game board start -->
+    <section class="game hidden">
+
+      <div class="game__header">
+        <img src="assets/logo.svg" alt="" class="game__logo">
+        <div class="game__turn">
+          <img src="assets/icon-x.svg" alt="" class="game__turn--image">
+          <p>TURN</p>
+        </div>
+        <button type="button" class="game__restart">
+          <img src="assets/icon-restart.svg" alt="Restart">
+        </button>
+      </div>
+
+      <div class="board">
+
+        <div class="board__cell" id="cell-1">
+          <img src="assets/icon-o.svg" alt="">
+        </div>
+        <div class="board__cell" id="cell-2">
+        </div>
+        <div class="board__cell" id="cell-3">
+        </div>
+
+        <div class="board__cell" id="cell-4">
+        </div>
+        <div class="board__cell" id="cell-5">
+        </div>
+        <div class="board__cell" id="cell-6">
+        </div>
+
+        <div class="board__cell" id="cell-7">
+        </div>
+        <div class="board__cell" id="cell-8">
+        </div>
+        <div class="board__cell" id="cell-9">
+        </div>
+
+      </div>
+
+      <div class="game__footer">
+
+        <div class="footer__box">
+           <p> X (<span id="x-player">YOU</span>) </p>
+           <span id="x-score">0</span>
+        </div>
+
+        <div class="footer__box">
+           <p>TIES</p>
+           <span id="ties">0</span>
+        </div>
+
+        <div class="footer__box">
+           <p> O (<span id="o-player">CPU</span>) </p>
+           <span id="o-score">0</span>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <section class="win-loss ">
+
+     <p class="win-loss__winner">YOU WON!</p>
+     <div class="win-loss__text">
+      <img src="assets/icon-x.svg" class="win-loss__winner-mark" alt="">
+      <p class="win-loss__takes-text win-loss__takes-text--x">TAKES THE ROUND</p>
+     </div>
+     <div class="win-loss__buttons">
+      <button type="button" class="win-loss__quit">QUIT</button>
+      <button type="button" class="win-loss__next">NEXT ROUND</button>
+     </div>
+
+    </section>
+
+    <section class="tied" >
+      <p>ROUND TIED</p>
+      <div class="win-loss__buttons">
+        <button type="button" class="win-loss__quit">QUIT</button>
+        <button type="button" class="win-loss__next">NEXT ROUND</button>
+      </div>
+    </section>
+
+    <section class="restart" >
+      <p>RESTART GAME?</p>
+      <div class="restart__buttons">
+        <button type="button" class="restart__no">NO, CANCEL</button>
+        <button type="button" class="restart__yes">YES, RESTART</button>
+      </div>
+    </section>
 
 
   </main>
 
 
-  <!-- Game board start -->
+  
 
-  <!-- x/o icon --> 
-   <!-- turn
-
-  X (You)  -->
-  <!-- Your score -->
-  <!-- Ties  -->
-  <!-- Ties score -->
-  <!-- X (CPU)  -->
-  <!-- CPU score -->
 
   <!-- Oh no, you lost
   You won!
