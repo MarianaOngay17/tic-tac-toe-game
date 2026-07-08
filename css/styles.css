@@ -172,6 +172,10 @@ body {
   letter-spacing: 1px;
   font-size: 0.9rem;
 }
+.game__turn--thinking {
+  opacity: 0.7;
+  animation: pulse 1s infinite alternate;
+}
 .game__restart {
   appearance: none;
   -moz-appearance: none;
@@ -227,6 +231,18 @@ body {
 .board__cell img {
   margin: 0;
 }
+.board__cell--Xwinner {
+  background-color: rgb(45, 195, 189);
+}
+.board__cell--Xwinner img {
+  filter: brightness(0);
+}
+.board__cell--Owinner {
+  background-color: rgb(242, 177, 55);
+}
+.board__cell--Owinner img {
+  filter: brightness(0);
+}
 
 .footer__box {
   display: flex;
@@ -268,7 +284,7 @@ body {
   position: fixed;
   right: -100%;
   opacity: 1;
-  transition: right 0.4s ease, opacity 0.3s ease;
+  transition: visibility 0.4s ease, opacity 0.6s ease;
   visibility: hidden;
   z-index: 10;
   display: flex;
@@ -376,7 +392,7 @@ body {
   position: fixed;
   right: -100%;
   opacity: 1;
-  transition: right 0.4s ease, opacity 0.3s ease;
+  transition: visibility 0.4s ease, opacity 0.6s ease;
   visibility: hidden;
   z-index: 10;
   display: flex;
@@ -463,6 +479,17 @@ body:has(.is-active)::after {
 
 .hidden {
   display: none !important;
+}
+
+@keyframes pulse {
+  from {
+    opacity: 0.5;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
 
 /*# sourceMappingURL=styles.css.map */
